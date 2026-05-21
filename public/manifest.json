@@ -1,0 +1,76 @@
+{
+  "id": "com.icl.lentajobrunnerv2",
+  "name": "ICL Lenta Runner",
+  "short_name": "ICL Lenta Run",
+  "description": "Эпичный бесконечный раннер про инженера на заявке в ЛЕНТУ! Помоги Сергею починить IT-инфраструктуру, обойти препятствия, собрать ЗИП и дойти до финиша.",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "start_url": "/?pwa=true",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#0F172A",
+  "theme_color": "#FCD34D",
+  "dir": "ltr",
+  "lang": "ru-RU",
+  "iarc_rating_id": "673f3cdd-6b22-44df-9195-2aa0630baeff",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.icl.lentajobrunner",
+      "id": "com.icl.lentajobrunner"
+    }
+  ],
+  "icons": [
+    {
+      "src": "icon-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-narrow-v2.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Главный интерфейс игры"
+    },
+    {
+      "src": "screenshot-wide-v2.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Режим широкого экрана консоли"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Начать игру",
+      "short_name": "Играть",
+      "description": "Быстрый старт эпичного раннера",
+      "url": "/?play=true",
+      "icons": [
+        {
+          "src": "shortcut-96-v2.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

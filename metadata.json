@@ -1,0 +1,6 @@
+{
+  "name": "ICL Engineer Lenta Runner",
+  "description": "Эпичный бесконечный раннер в стиле корпоративных комиксов! Помоги инженеру Сергею доставить ЗИП и запустить кассы в магазине ЛЕНТА.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
